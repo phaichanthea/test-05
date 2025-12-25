@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>អនុវិទ្យាល័យ ព្រៃរំដួល</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&family=Khmer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-[Kantumruy]">
+
+    <header class="bg-[#fff8d6] shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center py-6 md:py-10">
+                <img src="/svg/moeys_logo.svg" class="w-32 h-34 mb-4" alt="Logo">
+                
+                <h1 class="text-3xl md:text-5xl font-khmer-muol text-black mb-6 text-center tracking-wide">
+                    អនុវិទ្យាល័យ ព្រៃរំដួល
+                </h1>
+
+                <div class="md:hidden mb-4">
+                    <button id="menu-btn" class="focus:outline-none">
+                        <div class="humbuger">
+                            <i></i>
+                        </div>
+                    </button>
+                </div>
+
+                <div id="menu" class="hidden md:flex flex-col md:flex-row items-center w-full md:justify-between gap-6 border-t border-yellow-200 md:border-none pt-6 md:pt-0">
+                    
+                    <div class="relative w-full md:w-64 order-2 md:order-1">
+                        <input 
+                            type="text" 
+                            placeholder="ស្វែងរក..." 
+                            class="w-full px-3 py-2 bg-white border border-gray-300 rounded shadow-sm focus:outline-none focus:ring-1 focus:ring-blue-400 text-gray-600"
+                        >
+                        <span class="absolute right-3 top-2 text-gray-400">🔍</span>
+                    </div>
+
+                    <nav class="order-1 md:order-2">
+                        <ul class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-6 text-[#4a6fa5] text-lg font-medium">
+                            <li><a href="#" class="hover:text-blue-800 transition">ទំព័រដើម</a></li>
+                            <li><a href="#" class="hover:text-blue-800 transition">អំពី</a></li>
+                            <li><a href="#" class="hover:text-blue-800 transition">សិស្ស</a></li>
+                            <li><a href="#" class="hover:text-blue-800 transition">គ្រូបង្រៀន</a></li>
+                            <li><a href="#" class="hover:text-blue-800 transition">សេវាកម្ម</a></li>
+                            <li><a href="#" class="hover:text-blue-800 transition">ទំនាក់ទំនង</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="order-3 flex flex-col md:flex-row items-center gap-2">
+                        <a href="#" class="text-[#4a6fa5] font-semibold hover:underline px-4">ចូលគណនី</a>
+                        <a href="#" class="text-[#4a6fa5] font-semibold hover:underline px-4">ចុះឈ្មោះ</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <main class="bg-[url('/img/image.png')] bg-cover bg-center min-h-screen py-10">
+        <div class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+            <!-- មាតិកា ផ្នែកមួយ -->
+            <section class="mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">ស្វាគមន៍មកកាន់អនុវិទ្យាល័យ ព្រៃរំដួល</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    អនុវិទ្យាល័យ ព្រៃរំដួល គឺជាសាលាដែលផ្តោតលើការផ្តល់អប់រំគុណភាពខ្ពស់ និងបង្កើតបរិយាកាសសិក្សាដែលល្អបំផុតសម្រាប់សិស្សៗរបស់យើង។ យើងមានគ្រូបង្រៀនដែលមានជំនាញ និងមានការប្តេជ្ញាចិត្តក្នុងការជួយសិស្សៗឱ្យទទួលបានជោគជ័យក្នុងការសិក្សា និងជីវិត។
+                </p>
+            </section>
+
+            <!-- មាតិកា ផ្នែកពីរ -->
+            <section class="mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">សេវាកម្មរបស់យើង</h2>
+                <ul class="list-disc list-inside text-gray-600 leading-relaxed">
+                    <li>កម្មវិធីសិក្សាដែលមានគុណភាព</li>
+                    <li>សកម្មភាពក្រៅម៉ោង</li>
+                    <li>ការបណ្តុះបណ្តាលជំនាញជីវិត</li>
+                    <li>ការគាំទ្រសិស្ស និងប្រឹក្សា</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        const humbugerIcon = document.querySelector('.humbuger');
+
+        btn.addEventListener('click', () => {
+            // បើក/បិទ Menu
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            
+            // ប្ដូររូបរាង Hamburger ទៅជា X
+            humbugerIcon.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
